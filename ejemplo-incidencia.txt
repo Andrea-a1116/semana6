@@ -1,0 +1,4 @@
+{
+"tipo": "Basura en las calles",
+"descripcion": "La comunidad reporta que no han pasado los de la limpieza y las calles están sucias y con olores desde hace días."
+}
